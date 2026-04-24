@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: as-organics-api
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_PATH
+        value: /opt/render/project/src/grocery.db

@@ -1,0 +1,3 @@
+node_modules/
+grocery.db
+.env
